@@ -1,47 +1,47 @@
 {
   "tool": "asc",
-  "version": "7.21.2",
-  "source": "github rorkai/App-Store-Connect-CLI 7.21.2 checksums.txt",
+  "version": "7.22.0",
+  "source": "github rorkai/App-Store-Connect-CLI 7.22.0 checksums.txt",
   "targets": {
     "darwin-arm64": {
       "format": "file",
       "package": "asc-darwin-arm64",
-      "version": "7.21.2",
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.2/asc_7.21.2_macOS_arm64",
-      "sha256": "f37eefefbbc6ebcc4238fc01bc8f8d696c190a68939350c1aab97c7f6d5bfd44",
-      "size": 54235232
+      "version": "7.22.0",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_macOS_arm64",
+      "sha256": "a02af7f7ca204bfe381ec55032b172b3ede4b41034a5f48d1aacfbedc083043d",
+      "size": 54876464
     },
     "darwin-x64": {
       "format": "file",
       "package": "asc-darwin-x64",
-      "version": "7.21.2",
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.2/asc_7.21.2_macOS_amd64",
-      "sha256": "4616d6688263907b684015e8b3ba68b891f0baad80b12ce061489b73befc8bc2",
-      "size": 61229568
+      "version": "7.22.0",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_macOS_amd64",
+      "sha256": "2091cc2afce7a6787d4d19a1696eee53c331231c9f9de74c5d462a1c86494eb4",
+      "size": 61956960
     },
     "linux-arm64": {
       "format": "file",
       "package": "asc-linux-arm64",
-      "version": "7.21.2",
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.2/asc_7.21.2_linux_arm64",
-      "sha256": "b969ab99b4126d74f9c01e675966b04e5082e8cbf84d9c5824b5b86397fadaaf",
-      "size": 48890016
+      "version": "7.22.0",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_linux_arm64",
+      "sha256": "ed713faac9c9a7de055e254f432bf39b3a51f5c4d6c86888f4f9c38bbbaa3e62",
+      "size": 49610912
     },
     "linux-x64": {
       "format": "file",
       "package": "asc-linux-x64",
-      "version": "7.21.2",
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.2/asc_7.21.2_linux_amd64",
-      "sha256": "7e6a80c002bbb7013f667e45f3d1129cc16353969f28acd4b67691edbdcc3d19",
-      "size": 54730912
+      "version": "7.22.0",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_linux_amd64",
+      "sha256": "10b016c12914a7647cd6f77bbb203355ce067e2f66bab6ff4a76bf344fded88f",
+      "size": 55492768
     },
     "win32-x64": {
       "format": "file",
       "package": "asc-win32-x64",
-      "version": "7.21.2",
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.21.2/asc_7.21.2_windows_amd64.exe",
-      "sha256": "f7f4610b0c8829c09e90516306951eef40ed60334862c1adf5b25e32c9d07fc7",
-      "size": 55454208
+      "version": "7.22.0",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.22.0/asc_7.22.0_windows_amd64.exe",
+      "sha256": "256ede190fa666cbb596767605a7621d1ddda4f9a8b3ed300b9447ae97e325fa",
+      "size": 56225792
     }
   }
 }
